@@ -464,6 +464,7 @@ input {
 
 #Nombre,
 #Email {
+    color: #FF0000;
     align-self: normal;
     height: 40px;
     background: #FFFCEE;
